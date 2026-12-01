@@ -10,7 +10,7 @@ Frontend - React web app that visualy demonstrates Chain Replication process.
 
 ## Requirements
 - Downloaded Go Programming Language. (https://go.dev/)
-- Downloaded Node.js v16. Will not work with later releases! (https://nodejs.org/en)
+- Downloaded Node.js v16 or later (Node.js v16 is recommended). Newer versions are also supported (see below). (https://nodejs.org/en)
 
 ## Usage
 ```bash
@@ -31,4 +31,11 @@ cd Frontend
 npm install
 
 npm start
+
+# For newer Node.js versions
+# Linux or macOS
+NODE_OPTIONS=--openssl-legacy-provider npm start
+
+# Windows
+set NODE_OPTIONS=--openssl-legacy-provider && npm start
 ```
